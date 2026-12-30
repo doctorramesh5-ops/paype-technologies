@@ -1,575 +1,360 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>PAYPE Technologies — India's AI-Powered Business Platform</title>
-<meta name="description" content="PAYPE Technologies — ERP, HRMS, Social Hub, Payment Gateway, AI Builder & BankMe. Everything your business needs in one AI-powered platform."/>
-
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAYPE Technologies — One platform for payments, banking services, ERP, billing and AI agents</title>
+<meta name="description" content="PAYPE Technologies, Coimbatore: payment gateway, BankMe services, ERP with CRM and inventory, HR, billing with pay-by-QR, an AI app builder and a safety layer for AI agents. Sign in to any product from one place.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;}
-:root{
-  --navy:#0D1B3E;
-  --teal:#00C2A8;
-  --purple:#7B61FF;
-  --gold:#F59E0B;
-  --red:#EF4444;
-  --green:#10B981;
-  --bg:#060B18;
-  --bg2:#0C1528;
-  --bg3:#111D35;
-  --border:rgba(0,194,168,0.15);
-  --text:#E8EDF5;
-  --muted:#6B7FA3;
-}
-html{scroll-behavior:smooth;}
-body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;}
-a{text-decoration:none;color:inherit;}
-
-/* SCROLLBAR */
-::-webkit-scrollbar{width:4px;}
-::-webkit-scrollbar-track{background:var(--bg);}
-::-webkit-scrollbar-thumb{background:var(--teal);border-radius:4px;}
-
-/* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 48px;height:68px;display:flex;align-items:center;justify-content:space-between;background:rgba(6,11,24,0.92);backdrop-filter:blur(24px);border-bottom:1px solid var(--border);}
-.nav-brand{display:flex;align-items:center;gap:12px;}
-.nav-logo{width:36px;height:36px;border-radius:9px;overflow:hidden;}
-.nav-logo img{width:100%;height:100%;object-fit:contain;}
-.nav-name{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:900;letter-spacing:2px;color:var(--text);}
-.nav-name span{color:var(--teal);}
-.nav-links{display:flex;align-items:center;gap:28px;}
-.nav-links a{font-size:.82rem;font-weight:500;color:var(--muted);transition:.2s;letter-spacing:.3px;}
-.nav-links a:hover{color:var(--teal);}
-.nav-actions{display:flex;align-items:center;gap:10px;}
-.nav-login{font-size:.82rem;font-weight:600;color:var(--text);padding:8px 18px;border:1px solid var(--border);border-radius:8px;transition:.2s;}
-.nav-login:hover{border-color:var(--teal);color:var(--teal);}
-.nav-cta{font-size:.82rem;font-weight:700;color:var(--navy);background:var(--teal);padding:8px 18px;border-radius:8px;transition:.2s;}
-.nav-cta:hover{background:#00a892;transform:translateY(-1px);}
-
-/* HERO */
-.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 20px 80px;position:relative;overflow:hidden;}
-.hero-orb1{position:absolute;width:600px;height:600px;background:radial-gradient(circle,rgba(0,194,168,0.12) 0%,transparent 70%);top:-100px;left:-200px;pointer-events:none;}
-.hero-orb2{position:absolute;width:500px;height:500px;background:radial-gradient(circle,rgba(123,97,255,0.1) 0%,transparent 70%);bottom:-100px;right:-150px;pointer-events:none;}
-.hero-grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(0,194,168,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,194,168,0.04) 1px,transparent 1px);background-size:60px 60px;pointer-events:none;}
-.hero-content{position:relative;max-width:860px;}
-.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(0,194,168,0.08);border:1px solid rgba(0,194,168,0.25);border-radius:100px;padding:6px 18px;font-size:.75rem;font-weight:700;color:var(--teal);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:28px;}
-.hero-eyebrow span{width:6px;height:6px;border-radius:50%;background:var(--teal);animation:pulse 2s infinite;}
-@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.3;}}
-.hero h1{font-family:'Syne',sans-serif;font-size:clamp(2.8rem,6vw,5rem);font-weight:900;line-height:1.08;letter-spacing:-1px;margin-bottom:22px;}
-.hero h1 .line2{background:linear-gradient(135deg,var(--teal),var(--purple));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
-.hero-desc{font-size:1.05rem;color:var(--muted);max-width:580px;margin:0 auto 44px;line-height:1.75;font-weight:400;}
-.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:70px;}
-.btn-teal{background:var(--teal);color:var(--navy);font-weight:800;padding:14px 32px;border-radius:10px;font-size:.95rem;transition:.25s;display:inline-flex;align-items:center;gap:8px;}
-.btn-teal:hover{background:#00a892;transform:translateY(-2px);box-shadow:0 16px 40px rgba(0,194,168,0.3);}
-.btn-outline{background:transparent;color:var(--text);font-weight:600;padding:14px 32px;border-radius:10px;font-size:.95rem;border:1px solid var(--border);transition:.25s;display:inline-flex;align-items:center;gap:8px;}
-.btn-outline:hover{border-color:var(--teal);color:var(--teal);}
-.hero-stats{display:flex;gap:0;border:1px solid var(--border);border-radius:16px;background:var(--bg2);overflow:hidden;max-width:700px;margin:0 auto;}
-.hero-stat{flex:1;padding:22px 16px;text-align:center;border-right:1px solid var(--border);}
-.hero-stat:last-child{border-right:none;}
-.hero-stat-v{font-family:'Syne',sans-serif;font-size:1.8rem;font-weight:900;color:var(--teal);}
-.hero-stat-l{font-size:.72rem;color:var(--muted);margin-top:4px;letter-spacing:.5px;}
-
-/* PRODUCT TICKER */
-.ticker{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:14px 0;overflow:hidden;white-space:nowrap;}
-.ticker-inner{display:inline-flex;gap:48px;animation:ticker 25s linear infinite;}
-@keyframes ticker{from{transform:translateX(0);}to{transform:translateX(-50%);}}
-.ticker-item{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;font-weight:600;color:var(--muted);}
-.ticker-item span{color:var(--teal);}
-.ticker-dot{width:4px;height:4px;border-radius:50%;background:var(--border);}
-
-/* PRODUCTS */
-.section{padding:100px 48px;max-width:1300px;margin:0 auto;}
-.sec-label{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:2.5px;color:var(--teal);margin-bottom:14px;}
-.sec-title{font-family:'Syne',sans-serif;font-size:clamp(2rem,3.5vw,2.8rem);font-weight:900;margin-bottom:14px;letter-spacing:-.5px;}
-.sec-sub{color:var(--muted);font-size:.95rem;max-width:480px;line-height:1.7;}
-
-.products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px;}
-.prod-card{background:var(--bg2);border:1px solid var(--border);border-radius:20px;overflow:hidden;transition:.3s;position:relative;display:flex;flex-direction:column;}
-.prod-card:hover{border-color:rgba(0,194,168,0.4);transform:translateY(-5px);box-shadow:0 24px 48px rgba(0,0,0,0.5);}
-.prod-card-header{padding:28px 28px 20px;position:relative;overflow:hidden;}
-.prod-card-header::before{content:'';position:absolute;inset:0;opacity:.08;}
-.prod-icon-wrap{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:16px;background:rgba(255,255,255,0.08);}
-.prod-card h3{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:900;margin-bottom:4px;letter-spacing:.3px;}
-.prod-tagline{font-size:.78rem;color:rgba(255,255,255,.5);font-weight:500;}
-.prod-card-body{padding:20px 28px 28px;flex:1;display:flex;flex-direction:column;}
-.prod-features{list-style:none;margin-bottom:20px;flex:1;}
-.prod-features li{font-size:.82rem;color:var(--muted);padding:6px 0;display:flex;align-items:center;gap:9px;border-bottom:1px solid rgba(255,255,255,0.04);}
-.prod-features li:last-child{border:none;}
-.prod-features li::before{content:'';width:6px;height:6px;border-radius:50%;flex-shrink:0;}
-.prod-price-wrap{margin-bottom:18px;}
-.prod-price{font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:900;color:var(--text);}
-.prod-price sub{font-size:.8rem;font-weight:400;color:var(--muted);}
-.prod-price-note{font-size:.72rem;color:var(--muted);margin-top:3px;}
-.prod-actions{display:flex;gap:8px;}
-.btn-demo{flex:1;padding:10px;border:1px solid var(--border);background:transparent;color:var(--muted);border-radius:9px;font-size:.78rem;font-weight:700;cursor:pointer;font-family:'Inter',sans-serif;transition:.2s;}
-.btn-demo:hover{border-color:var(--teal);color:var(--teal);}
-.btn-buy{flex:1;padding:10px;border:none;border-radius:9px;font-size:.78rem;font-weight:700;cursor:pointer;font-family:'Inter',sans-serif;color:var(--navy);transition:.2s;}
-.badge-live{display:inline-block;background:rgba(16,185,129,0.15);border:1px solid rgba(16,185,129,0.3);color:var(--green);font-size:.65rem;font-weight:700;padding:2px 9px;border-radius:100px;margin-left:8px;vertical-align:middle;}
-
-/* FEATURES BAND */
-.features-band{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
-.features-inner{max-width:1300px;margin:0 auto;padding:80px 48px;}
-.features-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;}
-.feat{background:var(--bg3);border:1px solid var(--border);border-radius:16px;padding:26px;}
-.feat-icon{font-size:1.8rem;margin-bottom:14px;}
-.feat h4{font-size:.95rem;font-weight:700;margin-bottom:6px;}
-.feat p{color:var(--muted);font-size:.8rem;line-height:1.65;}
-
-/* DEMO MODAL */
-.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:2000;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(4px);}
-.modal-overlay.active{display:flex;}
-.modal-box{background:var(--bg2);border:1px solid var(--border);border-radius:20px;width:100%;max-width:560px;max-height:90vh;overflow-y:auto;}
-.modal-head{padding:20px 24px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--bg2);z-index:1;}
-.modal-title{font-family:'Syne',sans-serif;font-size:1rem;font-weight:800;}
-.modal-close{background:var(--bg3);border:1px solid var(--border);color:var(--muted);width:30px;height:30px;border-radius:8px;font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;}
-.modal-body{padding:24px;}
-
-/* CTA SECTION */
-.cta-section{padding:100px 48px;text-align:center;position:relative;overflow:hidden;}
-.cta-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 50% 50%,rgba(0,194,168,0.07) 0%,transparent 70%);pointer-events:none;}
-.cta-inner{position:relative;max-width:640px;margin:0 auto;}
-
-/* FOOTER */
-footer{background:var(--bg2);border-top:1px solid var(--border);}
-.footer-main{max-width:1300px;margin:0 auto;padding:64px 48px 40px;display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr 1fr;gap:40px;}
-.footer-brand-name{font-family:'Syne',sans-serif;font-size:1.2rem;font-weight:900;letter-spacing:3px;margin-bottom:12px;}
-.footer-brand-name span{color:var(--teal);}
-.footer-desc{font-size:.8rem;color:var(--muted);line-height:1.75;margin-bottom:16px;max-width:260px;}
-.footer-cin{font-size:.7rem;color:rgba(255,255,255,.2);line-height:1.8;}
-.footer-col h4{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);margin-bottom:16px;}
-.footer-col a{display:block;font-size:.8rem;color:rgba(255,255,255,.45);margin-bottom:9px;transition:.2s;}
-.footer-col a:hover{color:var(--teal);}
-.footer-bottom{border-top:1px solid var(--border);padding:20px 48px;max-width:1300px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;}
-.footer-bottom p{font-size:.75rem;color:rgba(255,255,255,.25);}
-
-/* TOAST */
-.toast-wrap{position:fixed;bottom:24px;right:24px;z-index:9999;display:flex;flex-direction:column;gap:8px;}
-.toast{background:var(--bg2);border:1px solid var(--border);color:var(--text);padding:12px 18px;border-radius:10px;font-size:.82rem;font-weight:500;opacity:0;transform:translateY(10px);transition:.3s;max-width:300px;}
-.toast.show{opacity:1;transform:translateY(0);}
-.toast.ok{border-color:rgba(16,185,129,.4);background:rgba(16,185,129,.1);color:var(--green);}
-.toast.err{border-color:rgba(239,68,68,.4);background:rgba(239,68,68,.1);color:var(--red);}
-
-/* RESPONSIVE */
-@media(max-width:1024px){.products-grid{grid-template-columns:1fr 1fr;}.features-grid{grid-template-columns:1fr 1fr;}.footer-main{grid-template-columns:1fr 1fr;}}
-@media(max-width:768px){nav{padding:0 20px;}.nav-links{display:none;}.hero{padding:100px 20px 60px;}.section{padding:70px 20px;}.products-grid{grid-template-columns:1fr;}.features-grid{grid-template-columns:1fr;}.footer-main{padding:48px 20px 32px;grid-template-columns:1fr 1fr;}.footer-bottom{padding:16px 20px;flex-direction:column;text-align:center;}.hero-stats{flex-direction:column;}.cta-section{padding:70px 20px;}.features-inner{padding:60px 20px;}}
+:root{--bg:#F5F7FB;--panel:#FFFFFF;--ink:#0B1226;--muted:#4A566F;--line:#D8DEEB;--teal:#007F6E;--teal-soft:#DDF5F0;--iris:#6B3FC4;--navy:#0B1226;--on-navy:#E8EDF8;--glow:rgba(0,127,110,.12);--robot-body:#EEF2FA;--robot-face:#FFFFFF;--shadow:0 8px 30px rgba(11,18,38,.08)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0A0F1E;--panel:#121A2E;--ink:#E8EDF8;--muted:#A3AFCB;--line:#26314C;--teal:#00E5C8;--teal-soft:#0F2F33;--iris:#C084FC;--navy:#060A15;--on-navy:#E8EDF8;--glow:rgba(0,229,200,.10);--robot-body:#162036;--robot-face:#0E1527;--shadow:0 8px 30px rgba(0,0,0,.35);color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0A0F1E;--panel:#121A2E;--ink:#E8EDF8;--muted:#A3AFCB;--line:#26314C;--teal:#00E5C8;--teal-soft:#0F2F33;--iris:#C084FC;--navy:#060A15;--on-navy:#E8EDF8;--glow:rgba(0,229,200,.10);--robot-body:#162036;--robot-face:#0E1527;--shadow:0 8px 30px rgba(0,0,0,.35);color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Syne,Inter,sans-serif;line-height:1.15;margin:0 0 .6rem;text-wrap:balance}
+h1{font-size:clamp(2rem,5vw,3.6rem);font-weight:800}h2{font-size:clamp(1.5rem,3.2vw,2.3rem);font-weight:800}h3{font-size:1.15rem;font-weight:700}
+p{margin:0 0 1rem}a{color:inherit}
+.wrap{max-width:72rem;margin:0 auto;padding-inline:max(1.1rem,env(safe-area-inset-left,0px)) max(1.1rem,env(safe-area-inset-right,0px))}
+.muted{color:var(--muted)}.small{font-size:.85rem}
+button,.btn{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:.6rem 1.05rem;border-radius:10px;font-weight:600;text-decoration:none;display:inline-block}
+.btn.primary{background:var(--teal);border-color:var(--teal);color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.primary{color:#04201C}}
+:root[data-theme=dark] .btn.primary{color:#04201C}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
+/* top bar */
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:1rem;padding-block:.65rem}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:Syne,sans-serif;font-weight:800;font-size:1.15rem}
+.brand img{width:34px;height:auto;border-radius:6px}
+nav.links{margin-left:auto;display:flex;gap:1.2rem;align-items:center}
+nav.links a{text-decoration:none;color:var(--muted);font-weight:500;font-size:.95rem}
+nav.links a:hover{color:var(--ink)}
+@media(max-width:820px){nav.links a.hide-s{display:none}}
+/* hero */
+.hero{padding:clamp(2.5rem,7vw,5.5rem) 0 2rem;background:radial-gradient(60rem 28rem at 80% -10%,var(--glow),transparent 70%)}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+@media(max-width:820px){.hero .grid{grid-template-columns:1fr}}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:.8rem}
+.lead{font-size:1.15rem;color:var(--muted);max-width:38rem}
+.cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;align-items:end}
+.team .robot{width:100%;height:auto}
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:44rem;margin-bottom:1.8rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+/* sign-in hub */
+.hub{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.9rem}
+.hub a{display:flex;gap:.8rem;align-items:center;padding:1rem;text-decoration:none;border:1px solid var(--line);border-radius:14px;background:var(--panel);transition:transform .15s,border-color .15s}
+.hub a:hover{transform:translateY(-2px);border-color:var(--teal)}
+.hub .dot{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-family:Syne;font-weight:800;color:#fff;flex:none}
+.hub b{display:block}.hub span{font-size:.85rem;color:var(--muted)}
+.hubnote{margin-top:1rem}
+/* service cards */
+.services{display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:1.1rem}
+.svc{padding:1.2rem;display:flex;flex-direction:column;min-width:0}
+.svc .top{display:flex;gap:.9rem;align-items:flex-start}
+.svc .robot{width:84px;flex:none}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:.12rem .55rem;border-radius:99px;margin-bottom:.35rem}
+.tag.live{background:var(--teal-soft);color:var(--teal)}
+.tag.pilot{background:color-mix(in srgb,var(--iris) 18%,transparent);color:var(--iris)}
+.tag.early{background:color-mix(in srgb,#E0A100 22%,transparent);color:#8A6200}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .tag.early{color:#F5B74A}}
+:root[data-theme=dark] .tag.early{color:#F5B74A}
+.tag.plan{background:var(--bg);color:var(--muted);border:1px dashed var(--line)}
+.svc p.desc{margin:.2rem 0 .8rem;color:var(--muted);font-size:.95rem}
+.svc .row{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap}
+.svc .row button,.svc .row a{padding:.45rem .8rem;font-size:.9rem}
+/* explainer */
+.how{display:none;margin-top:1rem;padding:1rem;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.how.open{display:block}
+.stage{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;position:relative;margin-bottom:.8rem}
+.stage::before{content:"";position:absolute;left:12%;right:12%;top:18px;height:3px;background:var(--line);border-radius:3px}
+.node{position:relative;text-align:center;font-size:.72rem;color:var(--muted);line-height:1.2}
+.node i{display:grid;place-items:center;width:36px;height:36px;margin:0 auto .3rem;border-radius:50%;background:var(--panel);border:2px solid var(--line);font-style:normal;font-weight:700;color:var(--muted);position:relative;z-index:1;transition:all .3s}
+.node.on i{border-color:var(--teal);background:var(--teal);color:#fff;transform:scale(1.12)}
+.node.done i{border-color:var(--teal);color:var(--teal)}
+.node.on{color:var(--ink);font-weight:600}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden;margin:.2rem 0 .7rem}
+.bar b{display:block;height:100%;width:0;background:var(--teal)}
+.cap{min-height:3.2em;font-size:.93rem}
+.ctl{display:flex;gap:.4rem;margin-top:.4rem}
+.ctl button{padding:.3rem .7rem;font-size:.82rem}
+.note{font-size:.8rem;color:var(--muted);margin-top:.6rem}
+/* robots */
+.robot{display:block;overflow:visible}
+.robot .float{animation:float 3.6s ease-in-out infinite}
+.robot .eye{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+.robot .ant{animation:pulse 2s ease-in-out infinite}
+.robot .wave{transform-box:fill-box;transform-origin:20% 90%;animation:wave 2.4s ease-in-out infinite}
+.robot:nth-child(2) .float{animation-delay:-1s}.robot:nth-child(3) .float{animation-delay:-2s}
+@keyframes float{50%{transform:translateY(-5px)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes pulse{50%{opacity:.35}}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}75%{transform:rotate(-18deg)}90%{transform:rotate(8deg)}}
+/* pricing */
+.price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.price{padding:1.2rem}
+.price .amt{font-family:Syne;font-weight:800;font-size:1.7rem}
+.price ul{padding-left:1.1rem;margin:.6rem 0 1rem;color:var(--muted);font-size:.93rem}
+.tbl{width:100%;border-collapse:collapse;font-size:.93rem}
+.tbl th,.tbl td{text-align:left;padding:.7rem .8rem;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{color:var(--muted);font-weight:600;font-size:.82rem;text-transform:uppercase;letter-spacing:.05em}
+.tblwrap{overflow-x:auto}
+/* roadmap */
+.road{display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:1.1rem}
+.when{font-size:.8rem;font-weight:700;color:var(--iris);letter-spacing:.06em;text-transform:uppercase}
+/* footer */
+footer{background:var(--navy);color:var(--on-navy);padding:2.4rem 0;margin-top:2rem}
+footer a{color:var(--on-navy);opacity:.85}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.5rem}
+footer .small{opacity:.75}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
-<!--paype-brand-1--><link rel="icon" type="image/png" href="data:image/png;base64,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"></head>
+</head>
 <body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><img alt="" src="data:image/png;base64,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"><span>PAYPE</span></a>
+  <nav class="links" aria-label="Main">
+    <a class="hide-s" href="#services">Services</a><a class="hide-s" href="#pricing">Charges</a><a class="hide-s" href="#roadmap">Next 6 months</a><a class="hide-s" href="#agents">AI agents</a><a class="hide-s" href="#contact">Contact</a>
+    <button id="theme" aria-label="Switch colour theme">Theme</button>
+    <a class="btn primary" href="#signin">Sign in</a>
+  </nav>
+</div></header>
 
-<!-- NAV -->
-<nav>
-  <div class="nav-brand">
-    <div class="nav-logo"><img src="paype_white.png" alt="PAYPE" style="width:36px;height:36px;object-fit:contain;border-radius:8px;"/></div>
-    <div class="nav-name">PAYPE <span>TECHNOLOGIES</span></div>
+<main id="top">
+<section class="hero"><div class="wrap grid">
+  <div>
+    <span class="eyebrow">PAYPE Technologies · Coimbatore, India</span>
+    <h1>Run your business on one platform. Let AI agents do the routine work.</h1>
+    <p class="lead">Payments, banking services, ERP with CRM and inventory, HR, billing with pay-by-QR, an AI app builder, and a safety layer for AI agents. Sign in to any of them from here. People stay in charge: agents prepare, people approve.</p>
+    <div class="cta"><a class="btn primary" href="#signin">Sign in to a product</a><a class="btn" href="#services">See what we offer</a><a class="btn" href="https://signup.paype.co.in">Create an account</a></div>
   </div>
-  <div class="nav-links">
-    <a href="#hero">Home</a>
-    <a href="#products">Products</a>
-    <a href="#features">Features</a>
-    <a href="#contact">Contact</a>
-    <a href="https://paype.co.in/privacy">Privacy</a>
-    <a href="https://paype.co.in/terms">Terms</a>
-    <a href="https://paype.co.in/refund">Refund</a>
+  <div class="team" id="heroTeam" aria-hidden="true"></div>
+</div></section>
+
+<section id="signin"><div class="wrap">
+  <div class="sec-head"><h2>Sign in, all in one place</h2><p class="muted">Pick the product you use. Each one opens its own secure sign-in page. One PAYPE-wide account is planned (see the roadmap below); until then each product keeps its own login.</p></div>
+  <div class="hub" id="hub"></div>
+  <p class="small muted hubnote">We never ask for your OTP, PIN or full Aadhaar number by phone, WhatsApp or email. Sign in only from the links on this page or the address you typed yourself.</p>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="sec-head"><h2>What we offer</h2><p class="muted">Each product has a small robot guide. Open “How it works” to watch the steps.</p></div>
+  <div class="services" id="svc"></div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <div class="sec-head"><h2>Charges, in one place</h2><p class="muted">These are the prices published today on each product's own page. They can change, and your order form or agreement is what counts. For products not listed with a price here, use the pricing link.</p></div>
+  <div class="price-grid" id="prices"></div>
+  <div class="card tblwrap" style="margin-top:1.2rem"><table class="tbl"><thead><tr><th>Product</th><th>Where to see its charges</th></tr></thead><tbody>
+    <tr><td><b>BankMe</b> (wallet, money transfer, bill payments, verification, APIs)</td><td><a href="https://bankme.co.in/developers.html">Published rates and API documentation</a></td></tr>
+    <tr><td><b>Payment gateway</b> and account activation</td><td><a href="https://paype.co.in/activation-pricing">Activation and pricing</a></td></tr>
+    <tr><td><b>AI Builder</b></td><td><a href="https://builder.paype.co.in/buy/">Plans and checkout</a></td></tr>
+    <tr><td><b>PAYPE Bill</b>, <b>ERP</b>, <b>HR</b></td><td><a href="#contact">Ask us for a quote</a></td></tr>
+  </tbody></table></div>
+  <p class="small muted" style="margin-top:.8rem">Taxes (such as GST) are shown on each invoice. Payments for products you buy online are made through the PAYPE payment gateway on that product's checkout page. A single cart for all products is planned (see the roadmap).</p>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+  <div class="sec-head"><h2>The next six months</h2><p class="muted">January to June 2027. These are plans, not promises: dates may move, and nothing here is a regulatory approval. Each robot below is a future helper; open one to see how it is meant to work.</p></div>
+  <div class="road" id="road"></div>
+</div></section>
+
+<section id="agents"><div class="wrap">
+  <div class="sec-head"><h2>AI agents for bigger jobs</h2><p class="muted">Beyond the six-month plan, we are working towards agents for markets, protection and hospitals. All of them run behind the safety layer above, a person stays responsible, and none is available to the public yet. Open one to see how it is meant to work.</p></div>
+  <div class="road" id="fut"></div>
+  <p class="small muted" style="margin-top:.8rem">These are plans and ideas, not promises, regulatory approvals or advice. Market reports are information only and not investment advice.</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="card" style="padding:1.5rem">
+    <h2>Talk to us</h2>
+    <p class="muted">Tell us what you want to run. We will point you to the right product and set up a demo.</p>
+    <p><b>Accounts and sales:</b> <a href="mailto:accounts@paype.co.in">accounts@paype.co.in</a><br><b>Support:</b> <a href="mailto:itsupport@paype.co.in">itsupport@paype.co.in</a><br><b>Phone:</b> <a href="tel:+919944857191">+91 99448 57191</a></p>
   </div>
-  <div class="nav-actions">
-    <a href="https://app.paype.co.in/login" class="nav-login" style="border-color:rgba(0,194,168,0.4);color:#00C2A8;">⚡ AI Builder</a>
-    <a href="https://signup.paype.co.in" class="nav-login">Sign In</a>
-    <a href="https://signup.paype.co.in" class="nav-cta">Free Trial →</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><b>PAYPE Technologies Pvt. Ltd.</b><br><span class="small">Coimbatore, Tamil Nadu, India</span></div>
+    <div><a href="https://paype.co.in/terms">Terms</a><br><a href="https://paype.co.in/privacy">Privacy</a><br><a href="https://paype.co.in/refund">Refunds</a></div>
+    <div class="small">Some services are provided with partners and are subject to their approvals and your verification. AI agents are in pilot: they prepare drafts and a person approves. Roadmap items are plans, not commitments.</div>
   </div>
-</nav>
-
-<!-- HERO -->
-<div class="hero" id="hero">
-  <div class="hero-orb1"></div>
-  <div class="hero-orb2"></div>
-  <div class="hero-grid-bg"></div>
-  <div class="hero-content">
-    <div class="hero-eyebrow"><span></span>India's #1 AI-Powered Business Platform</div>
-    <h1>Everything Your Business<br><span class="line2">Needs. In One Platform.</span></h1>
-    <p class="hero-desc">ERP · HRMS · Social Hub · Payment Gateway · AI Builder · BankMe — all powered by AI. Start free. Scale unlimited.</p>
-    <div class="hero-btns">
-      <a href="https://signup.paype.co.in" class="btn-teal">🚀 Start Free Trial — 14 Days</a>
-      <a href="#products" class="btn-outline">👁️ View All Products</a>
-    </div>
-    <div class="hero-stats">
-      <div class="hero-stat"><div class="hero-stat-v">7+</div><div class="hero-stat-l">Products</div></div>
-      <div class="hero-stat"><div class="hero-stat-v">AI</div><div class="hero-stat-l">AI Powered</div></div>
-      <div class="hero-stat"><div class="hero-stat-v">14</div><div class="hero-stat-l">Day Free Trial</div></div>
-      <div class="hero-stat"><div class="hero-stat-v">WL</div><div class="hero-stat-l">White Label</div></div>
-      <div class="hero-stat"><div class="hero-stat-v">24/7</div><div class="hero-stat-l">Support</div></div>
-    </div>
-  </div>
-</div>
-
-<!-- TICKER -->
-<div class="ticker">
-  <div class="ticker-inner">
-    <div class="ticker-item"><span>📊</span> PAYPE ERP</div><div class="ticker-dot"></div>
-    <div class="ticker-item"><span>👥</span> PAYPE HRMS</div><div class="ticker-dot"></div>
-    <div class="ticker-item"><span>📣</span> PAYPE SOCIAL HUB</div><div class="ticker-dot"></div>
-    <div class="ticker-item"><span>💳</span> PAYPE PAY GATEWAY</div><div class="ticker-dot"></div>
-    <div class="ticker-item"><span>🤖</span> PAYPE AI BUILDER</div><div class="ticker-dot"></div>
-    <div class="ticker-item"><span>🏦</span> BANKME</div><div class="ticker-dot"></div>
-    <div class="ticker-item"><span>📊</span> PAYPE ERP</div><div class="ticker-dot"></div>
-    <div class="ticker-item"><span>👥</span> PAYPE HRMS</div><div class="ticker-dot"></div>
-    <div class="ticker-item"><span>📣</span> PAYPE SOCIAL HUB</div><div class="ticker-dot"></div>
-    <div class="ticker-item"><span>💳</span> PAYPE PAY GATEWAY</div><div class="ticker-dot"></div>
-    <div class="ticker-item"><span>🤖</span> PAYPE AI BUILDER</div><div class="ticker-dot"></div>
-    <div class="ticker-item"><span>🏦</span> BANKME</div><div class="ticker-dot"></div>
-  </div>
-</div>
-
-<!-- PRODUCTS -->
-<div style="padding:100px 48px;" id="products">
-  <div style="max-width:1300px;margin:0 auto;">
-    <div class="sec-label">Our Products</div>
-    <h2 class="sec-title">A Complete Business Ecosystem</h2>
-    <p class="sec-sub">Try any product FREE for 14 days. No credit card required.</p>
-
-    <div class="products-grid" style="margin-top:56px;">
-
-      <!-- ERP -->
-      <div class="prod-card">
-        <div class="prod-card-header" style="background:linear-gradient(135deg,#0D1B3E,#1a3a6e);">
-          <div class="prod-icon-wrap">📊</div>
-          <h3>PAYPE ERP <span class="badge-live">Live</span></h3>
-          <div class="prod-tagline">Complete Business Management</div>
-        </div>
-        <div class="prod-card-body">
-          <ul class="prod-features">
-            <li style="--dot-color:#00C2A8;">Accounting & Finance Module</li>
-            <li>Procurement & Inventory</li>
-            <li>CEO Dashboard with Live Analytics</li>
-            <li>AI Assistant — Smart Automation</li>
-            <li>GST Reports & Tax Filing</li>
-            <li>Multi-user Access Control</li>
-          </ul>
-          <div class="prod-price-wrap">
-            <div class="prod-price">₹2,999 <sub>/month</sub></div>
-            <div class="prod-price-note">14-day free trial · No credit card</div>
-          </div>
-          <div class="prod-actions">
-            <button class="btn-demo" onclick="openDemo('erp')">👁️ Live Demo</button>
-            <button class="btn-buy" style="background:linear-gradient(135deg,#0D1B3E,#1a3a6e);color:white;" onclick="window.open('https://signup.paype.co.in','_blank')">Get Started →</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- HRMS -->
-      <div class="prod-card">
-        <div class="prod-card-header" style="background:linear-gradient(135deg,#7B61FF,#5B41DF);">
-          <div class="prod-icon-wrap">👥</div>
-          <h3>PAYPE HRMS <span class="badge-live">Live</span></h3>
-          <div class="prod-tagline">Human Resource Management</div>
-        </div>
-        <div class="prod-card-body">
-          <ul class="prod-features">
-            <li>Employee Profiles & Documents</li>
-            <li>Attendance & Leave Management</li>
-            <li>ATS — Recruitment Pipeline</li>
-            <li>Offer Letters & Onboarding</li>
-            <li>IT Asset Management</li>
-            <li>Payroll Processing</li>
-          </ul>
-          <div class="prod-price-wrap">
-            <div class="prod-price">₹999 <sub>/month</sub></div>
-            <div class="prod-price-note">14-day free trial · No credit card</div>
-          </div>
-          <div class="prod-actions">
-            <button class="btn-demo" onclick="openDemo('hrms')">👁️ Live Demo</button>
-            <button class="btn-buy" style="background:linear-gradient(135deg,#7B61FF,#5B41DF);color:white;" onclick="window.open('https://signup.paype.co.in','_blank')">Get Started →</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- SOCIAL HUB -->
-      <div class="prod-card">
-        <div class="prod-card-header" style="background:linear-gradient(135deg,#00C2A8,#009E8A);">
-          <div class="prod-icon-wrap">📣</div>
-          <h3>PAYPE SOCIAL HUB <span class="badge-live">Live</span></h3>
-          <div class="prod-tagline">AI Marketing Platform</div>
-        </div>
-        <div class="prod-card-body">
-          <ul class="prod-features">
-            <li>Bulk SMS & WhatsApp Marketing</li>
-            <li>Email & Gmail Campaigns</li>
-            <li>Meta, LinkedIn & YouTube Ads</li>
-            <li>SEO / GEO / AEO / AIO Optimizer</li>
-            <li>AI Content Generator</li>
-            <li>Campaign Analytics Dashboard</li>
-          </ul>
-          <div class="prod-price-wrap">
-            <div class="prod-price">₹2,999 <sub>/month</sub></div>
-            <div class="prod-price-note">14-day free trial · No credit card</div>
-          </div>
-          <div class="prod-actions">
-            <button class="btn-demo" onclick="openDemo('social')">👁️ Live Demo</button>
-            <button class="btn-buy" style="background:linear-gradient(135deg,#00C2A8,#009E8A);color:#0D1B3E;" onclick="window.open('https://signup.paype.co.in','_blank')">Get Started →</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- PAYMENT GATEWAY -->
-      <div class="prod-card">
-        <div class="prod-card-header" style="background:linear-gradient(135deg,#F59E0B,#D97706);">
-          <div class="prod-icon-wrap">💳</div>
-          <h3>PAYPE PAY GATEWAY <span class="badge-live">Live</span></h3>
-          <div class="prod-tagline">PhonePe TSP Partner · One-time Activation</div>
-        </div>
-        <div class="prod-card-body">
-          <ul class="prod-features">
-            <li>PhonePe Standard Checkout</li>
-            <li>UPI, Cards & Net Banking</li>
-            <li>Live Production Credentials</li>
-            <li>Merchant Dashboard Access</li>
-            <li>Refund & Reconciliation Tools</li>
-            <li>Standard / NBFC / B2B Categories</li>
-          </ul>
-          <div class="prod-price-wrap">
-            <div class="prod-price">₹4,999 <sub>onwards</sub></div>
-            <div class="prod-price-note">One-time activation + 18% GST · No monthly fee</div>
-          </div>
-          <div class="prod-actions">
-            <button class="btn-demo" onclick="openDemo('pg')">👁️ Live Demo</button>
-            <button class="btn-buy" style="background:linear-gradient(135deg,#F59E0B,#D97706);color:#0D1B3E;" onclick="window.open('https://pg.paype.co.in','_blank')">Get Activated →</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- AI BUILDER -->
-      <div class="prod-card">
-        <div class="prod-card-header" style="background:linear-gradient(135deg,#EF4444,#B91C1C);">
-          <div class="prod-icon-wrap">🤖</div>
-          <h3>PAYPE AI BUILDER <span class="badge-live">Live</span></h3>
-          <div class="prod-tagline">Build Apps with AI Powered</div>
-        </div>
-        <div class="prod-card-body">
-          <ul class="prod-features">
-            <li>Build Apps with AI</li>
-            <li>Dual AI Integration</li>
-            <li>No Coding Required</li>
-            <li>Live Preview & Download</li>
-            <li>Android & iOS Mobile App</li>
-            <li>Credits Based System</li>
-          </ul>
-          <div class="prod-price-wrap">
-            <div class="prod-price">₹799 <sub>/month</sub></div>
-            <div class="prod-price-note">100 credits · 14-day free trial</div>
-          </div>
-          <div class="prod-actions">
-            <button class="btn-demo" onclick="openDemo('ai')">👁️ Live Demo</button>
-            <button class="btn-buy" style="background:linear-gradient(135deg,#EF4444,#B91C1C);color:white;" onclick="window.open('https://app.paype.co.in','_blank')">Launch App →</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- BANKME -->
-      <div class="prod-card">
-        <div class="prod-card-header" style="background:linear-gradient(135deg,#10B981,#059669);">
-          <div class="prod-icon-wrap">🏦</div>
-          <h3>BANKME <span class="badge-live">Live</span></h3>
-          <div class="prod-tagline">Banking & Finance Tools</div>
-        </div>
-        <div class="prod-card-body">
-          <ul class="prod-features">
-            <li>Business Banking Management</li>
-            <li>Loan & Credit Tools</li>
-            <li>Credit Score Monitoring</li>
-            <li>Financial Analytics</li>
-            <li>GST Filing Assistant</li>
-            <li>Investment Portfolio Tracker</li>
-          </ul>
-          <div class="prod-price-wrap">
-            <div class="prod-price">₹499 <sub>/month</sub></div>
-            <div class="prod-price-note">14-day free trial · No credit card</div>
-          </div>
-          <div class="prod-actions">
-            <button class="btn-demo" onclick="openDemo('bankme')">👁️ Live Demo</button>
-            <button class="btn-buy" style="background:linear-gradient(135deg,#10B981,#059669);color:white;" onclick="window.open('https://bankme.co.in','_blank')">Get Started →</button>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</div>
-
-<!-- FEATURES BAND -->
-<div class="features-band" id="features">
-  <div class="features-inner">
-    <div class="sec-label">Why PAYPE</div>
-    <h2 class="sec-title">Built for Indian Businesses</h2>
-    <p class="sec-sub">Every tool you need to run, manage, and grow your business — under one roof.</p>
-    <div class="features-grid">
-      <div class="feat"><div class="feat-icon">🤖</div><h4>AI Powered</h4><p>All products integrate advanced AI for intelligent automation, content generation, and business insights.</p></div>
-      <div class="feat"><div class="feat-icon">🇮🇳</div><h4>Made for India</h4><p>UPI payments, GST compliance, Indian phone OTP, Hindi/English support, and pricing tailored for Indian businesses.</p></div>
-      <div class="feat"><div class="feat-icon">🔒</div><h4>Enterprise Security</h4><p>Firebase-backed authentication, encrypted data storage, role-based access control, and audit trails.</p></div>
-      <div class="feat"><div class="feat-icon">⚡</div><h4>Lightning Fast</h4><p>Cloudflare-powered global infrastructure ensures every product loads in milliseconds, anywhere in the world.</p></div>
-      <div class="feat"><div class="feat-icon">🏷️</div><h4>White Label Ready</h4><p>Rebrand any PAYPE product with your logo, domain, and colors. Resell to your clients with full margin control.</p></div>
-      <div class="feat"><div class="feat-icon">📱</div><h4>Mobile First</h4><p>All products are fully responsive. AI Builder is available as a native Android app, iOS coming soon.</p></div>
-      <div class="feat"><div class="feat-icon">🔗</div><h4>Integrated Ecosystem</h4><p>All PAYPE products share one login, one dashboard, and seamlessly pass data between ERP, HRMS, and payments.</p></div>
-      <div class="feat"><div class="feat-icon">💬</div><h4>24/7 Expert Support</h4><p>Dedicated support via email, phone, and in-app chat. Response guaranteed within 24 hours for all plans.</p></div>
-    </div>
-  </div>
-</div>
-
-
-<!-- CONTACT -->
-<div style="padding:100px 48px;max-width:1300px;margin:0 auto;" id="contact">
-  <div class="sec-label">Get In Touch</div>
-  <h2 class="sec-title">Contact Us</h2>
-  <p class="sec-sub">Our team is ready to help you find the right solution for your business.</p>
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px;">
-    <div style="background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:32px;text-align:center;">
-      <div style="font-size:2.5rem;margin-bottom:16px;">📧</div>
-      <h3 style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:800;margin-bottom:8px;">General Support</h3>
-      <a href="mailto:itsupport@paype.co.in" style="color:var(--teal);font-size:.85rem;">itsupport@paype.co.in</a>
-    </div>
-    <div style="background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:32px;text-align:center;">
-      <div style="font-size:2.5rem;margin-bottom:16px;">📊</div>
-      <h3 style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:800;margin-bottom:8px;">ERP & Accounts</h3>
-      <a href="mailto:accounts@paype.co.in" style="color:var(--teal);font-size:.85rem;">accounts@paype.co.in</a>
-    </div>
-    <div style="background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:32px;text-align:center;">
-      <div style="font-size:2.5rem;margin-bottom:16px;">👥</div>
-      <h3 style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:800;margin-bottom:8px;">HRMS & HR</h3>
-      <a href="mailto:hr@paype.co.in" style="color:var(--teal);font-size:.85rem;">hr@paype.co.in</a>
-    </div>
-    <div style="background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:32px;text-align:center;">
-      <div style="font-size:2.5rem;margin-bottom:16px;">📱</div>
-      <h3 style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:800;margin-bottom:8px;">Phone Support</h3>
-      <a href="tel:+919944857191" style="color:var(--teal);font-size:.85rem;">+91 99448 57191</a>
-    </div>
-    <div style="background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:32px;text-align:center;">
-      <div style="font-size:2.5rem;margin-bottom:16px;">📍</div>
-      <h3 style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:800;margin-bottom:8px;">Office Address</h3>
-      <p style="color:var(--muted);font-size:.82rem;line-height:1.7;">277/1A, Annamalai Industrial Park,<br/>Kalapatti, Coimbatore — 641048<br/>Tamil Nadu, India</p>
-    </div>
-    <div style="background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:32px;text-align:center;">
-      <div style="font-size:2.5rem;margin-bottom:16px;">⏰</div>
-      <h3 style="font-family:'Syne',sans-serif;font-size:1rem;font-weight:800;margin-bottom:8px;">Support Hours</h3>
-      <p style="color:var(--muted);font-size:.82rem;line-height:1.7;">Monday — Saturday<br/>9:00 AM — 6:00 PM IST<br/>Email support 24/7</p>
-    </div>
-  </div>
-
-  <!-- Terms & Refund quick links -->
-  <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:40px;padding:28px;background:var(--bg2);border:1px solid var(--border);border-radius:16px;align-items:center;justify-content:space-between;">
-    <div>
-      <h4 style="font-size:1rem;font-weight:700;margin-bottom:4px;">Legal & Policies</h4>
-      <p style="color:var(--muted);font-size:.82rem;">Read our policies before using PAYPE services.</p>
-    </div>
-    <div style="display:flex;gap:10px;flex-wrap:wrap;">
-      <a href="https://paype.co.in/privacy" style="padding:9px 18px;background:var(--bg3);border:1px solid var(--border);border-radius:9px;font-size:.8rem;font-weight:600;color:var(--text);transition:.2s;">🔒 Privacy Policy</a>
-      <a href="https://paype.co.in/terms" style="padding:9px 18px;background:var(--bg3);border:1px solid var(--border);border-radius:9px;font-size:.8rem;font-weight:600;color:var(--text);">📋 Terms of Service</a>
-      <a href="https://paype.co.in/refund" style="padding:9px 18px;background:var(--bg3);border:1px solid var(--border);border-radius:9px;font-size:.8rem;font-weight:600;color:var(--text);">💰 Refund Policy</a>
-      <a href="https://paype.co.in/activation-pricing" style="padding:9px 18px;background:var(--bg3);border:1px solid var(--border);border-radius:9px;font-size:.8rem;font-weight:600;color:var(--text);">💎 Pricing</a>
-    </div>
-  </div>
-</div>
-
-<!-- CTA -->
-<div class="cta-section">
-  <div class="cta-inner">
-    <div class="sec-label" style="text-align:center;">Get Started Today</div>
-    <h2 class="sec-title" style="text-align:center;">Ready to transform your business?</h2>
-    <p style="color:var(--muted);font-size:.95rem;margin:16px auto 40px;max-width:480px;line-height:1.7;text-align:center;">Join hundreds of Indian businesses already running on PAYPE. 14-day free trial, no credit card required.</p>
-    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
-      <a href="https://signup.paype.co.in" class="btn-teal">🚀 Start Free Trial Now</a>
-      <a href="mailto:accounts@paype.co.in" class="btn-outline">📧 Contact Sales</a>
-    </div>
-  </div>
-</div>
-
-<!-- FOOTER -->
-<footer>
-  <div class="footer-main">
-    <div>
-      <div class="footer-brand-name">PAYPE <span>TECHNOLOGIES</span></div>
-      <p class="footer-desc">India's AI-powered business platform — ERP, HRMS, Social Hub, Payment Gateway, AI Builder and BankMe. Everything your business needs.</p>
-      <p class="footer-desc" style="margin-top:8px;">277/1A, Annamalai Industrial Park,<br/>Kalapatti, Coimbatore — 641048<br/>Tamil Nadu, India</p>
-      <p class="footer-cin">CIN: U74994TN2022PTC151114 · GST: 33AAMCP7960K1ZU<br/>LEI: 64886C37CCC7Z3ML1573 · Trademark Applied</p>
-    </div>
-    <div class="footer-col">
-      <h4>Products</h4>
-      <a href="https://erp.paype.co.in" target="_blank">PAYPE ERP</a>
-      <a href="https://hr.paype.co.in" target="_blank">PAYPE HRMS</a>
-      <a href="https://social.paype.co.in" target="_blank">Social Hub</a>
-      <a href="https://pg.paype.co.in" target="_blank">Pay Gateway</a>
-      <a href="https://app.paype.co.in" target="_blank">AI Builder</a>
-      <a href="https://bankme.co.in" target="_blank">BankMe</a>
-    </div>
-    <div class="footer-col">
-      <h4>Contact</h4>
-      <a href="mailto:itsupport@paype.co.in">itsupport@paype.co.in</a>
-      <a href="mailto:accounts@paype.co.in">accounts@paype.co.in</a>
-      <a href="mailto:hr@paype.co.in">hr@paype.co.in</a>
-      <a href="tel:+919944857191">+91 99448 57191</a>
-    </div>
-    <div class="footer-col">
-      <h4>Company</h4>
-      <a href="https://paype.co.in/privacy">Privacy Policy</a>
-      <a href="https://paype.co.in/terms">Terms of Service</a>
-      <a href="https://paype.co.in/refund">Refund Policy</a>
-      <a href="https://signup.paype.co.in">Sign Up</a>
-    </div>
-    <div class="footer-col">
-      <h4>Quick Demo</h4>
-      <a href="https://erp.paype.co.in" target="_blank">Try ERP Demo</a>
-      <a href="https://hr.paype.co.in" target="_blank">Try HRMS Demo</a>
-      <a href="https://social.paype.co.in" target="_blank">Try Social Demo</a>
-      <a href="https://app.paype.co.in" target="_blank">Try AI Builder</a>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <p>© 2026 PAYPE Technologies Private Limited. All Rights Reserved. Trademark Applied.</p>
-    <p>Made with ❤️ in India 🇮🇳 · Coimbatore, Tamil Nadu</p>
-  </div>
-</footer>
-
-<!-- DEMO MODAL -->
-<div class="modal-overlay" id="demoModal" onclick="if(event.target===this)closeDemoModal()">
-  <div class="modal-box">
-    <div class="modal-head">
-      <div class="modal-title" id="demoTitle">Live Demo</div>
-      <button class="modal-close" onclick="closeDemoModal()">✕</button>
-    </div>
-    <div class="modal-body" id="demoBody"></div>
-  </div>
-</div>
-
-<div class="toast-wrap" id="toastWrap"></div>
+  <p class="small" style="margin-top:1.2rem">© <span id="yr"></span> PAYPE Technologies Pvt. Ltd.</p>
+</div></footer>
 
 <script>
-var DEMOS={
-  erp:{title:'📊 PAYPE ERP — Live Demo',url:'https://erp.paype.co.in',features:['Accounting & Finance','Procurement & Purchase Orders','CEO Dashboard with Live Analytics','AI Assistant — Smart Automation','Vendor Management & Payments','GST Reports & Tax Filing']},
-  hrms:{title:'👥 PAYPE HRMS — Live Demo',url:'https://hr.paype.co.in',features:['Employee Profiles & Documents','Attendance & Leave Management','ATS — Recruitment Pipeline','Offer Letters & Onboarding','IT Asset Management','Interview Scheduling']},
-  social:{title:'📣 PAYPE Social Hub — Live Demo',url:'https://social.paype.co.in',features:['Bulk SMS & WhatsApp Marketing','Email / Gmail Campaigns','Meta (Facebook+Instagram) Ads','LinkedIn & YouTube Marketing','SEO/GEO/AEO/AIO Optimizer','AI Content Generator']},
-  pg:{title:'💳 PAYPE Pay Gateway — Live Demo',url:'https://pg.paype.co.in',features:['PhonePe Standard Checkout','UPI, Cards, Net Banking','Auto Reconciliation','Webhook & Refund Management','Merchant Dashboard','Real-time Transaction Reports']},
-  ai:{title:'🤖 PAYPE AI Builder — Live Demo',url:'https://app.paype.co.in',features:['Build AI Apps with AI','Dual AI Integration','No Coding Required','Custom App Generation','Preview & Download','Mobile App Available']},
-  bankme:{title:'🏦 BankMe — Live Demo',url:'https://bankme.co.in',features:['Business Banking Tools','Loan Management','Credit Score Monitoring','Financial Analytics','GST Filing Assistant','Investment Portfolio']}
-};
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)};
+var el=function(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
 
-function openDemo(prod){
-  var d=DEMOS[prod];if(!d)return;
-  document.getElementById('demoTitle').textContent=d.title;
-  var h='<div style="background:var(--bg3);border:1px solid var(--border);border-radius:12px;padding:18px;margin-bottom:20px;">';
-  h+='<div style="font-size:.75rem;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;">&#128274; Private demo</div>';
-  h+='<div style="font-size:.85rem;line-height:1.7;color:var(--text);">For your security we do not publish demo logins. Request a demo and our team will give you a personal, time-limited access.</div></div>';
-  h+='<div style="font-size:.8rem;font-weight:700;color:var(--text);margin-bottom:12px;">✅ Key Features</div>';
-  h+='<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:20px;">';
-  d.features.forEach(function(f){h+='<div style="display:flex;align-items:center;gap:7px;font-size:.78rem;color:var(--muted);"><span style="color:var(--green);font-size:.65rem;">✅</span>'+f+'</div>';});
-  h+='</div>';
-  h+='<a href="contact.html?demo='+encodeURIComponent(prod)+'" style="display:block;padding:13px;background:var(--teal);color:var(--navy);border-radius:10px;font-size:.85rem;font-weight:800;text-align:center;text-decoration:none;">Request a private demo &rarr;</a>';
-  h+='<a href="https://signup.paype.co.in" target="_blank" style="display:block;padding:13px;background:transparent;color:var(--muted);border:1px solid var(--border);border-radius:10px;font-size:.82rem;font-weight:600;text-align:center;text-decoration:none;margin-top:8px;">Start Free Trial →</a>';
-  document.getElementById('demoBody').innerHTML=h;
-  document.getElementById('demoModal').classList.add('active');
+/* ---------- theme ---------- */
+var root=document.documentElement,tb=$('#theme');
+try{var t=localStorage.getItem('paype_site_theme');if(t)root.setAttribute('data-theme',t)}catch(e){}
+tb.addEventListener('click',function(){var dark=root.getAttribute('data-theme')?root.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme:dark)').matches;var n=dark?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('paype_site_theme',n)}catch(e){}});
+$('#yr').textContent=new Date().getFullYear();
+
+/* ---------- robots (original characters, drawn in code) ---------- */
+var ICON={
+ coin:'<circle cx="60" cy="100" r="10" fill="none" stroke="C" stroke-width="3"/><path d="M56 96h8M56 100h8M58 96c4 0 4 6 0 6l5 5" fill="none" stroke="C" stroke-width="2" stroke-linecap="round"/>',
+ bank:'<path d="M48 108h24M50 108V98M60 108V98M70 108V98M46 98h28L60 90z" fill="none" stroke="C" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>',
+ grid:'<rect x="49" y="90" width="9" height="9" rx="2" fill="C"/><rect x="62" y="90" width="9" height="9" rx="2" fill="C" opacity=".6"/><rect x="49" y="103" width="9" height="9" rx="2" fill="C" opacity=".6"/><rect x="62" y="103" width="9" height="9" rx="2" fill="C"/>',
+ people:'<circle cx="52" cy="95" r="4.5" fill="C"/><path d="M43 111a9 9 0 0 1 18 0z" fill="C"/><circle cx="68" cy="95" r="4.5" fill="C" opacity=".6"/><path d="M59 111a9 9 0 0 1 18 0z" fill="C" opacity=".6"/>',
+ doc:'<rect x="50" y="88" width="20" height="26" rx="3" fill="none" stroke="C" stroke-width="3"/><path d="M54 97h12M54 103h12M54 109h7" stroke="C" stroke-width="2.4" stroke-linecap="round"/>',
+ qr:'<rect x="49" y="89" width="8" height="8" fill="C"/><rect x="63" y="89" width="8" height="8" fill="C"/><rect x="49" y="103" width="8" height="8" fill="C"/><rect x="63" y="103" width="4" height="4" fill="C"/><rect x="68" y="108" width="4" height="4" fill="C"/>',
+ wrench:'<path d="M51 111l12-12M58 92a8 8 0 0 0 9 9l-3-3 3-3-6-6z" fill="none" stroke="C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>',
+ shield:'<path d="M60 88l12 4v8c0 7-5 11-12 14-7-3-12-7-12-14v-8z" fill="none" stroke="C" stroke-width="3" stroke-linejoin="round"/><path d="M55 101l4 4 7-8" fill="none" stroke="C" stroke-width="3" stroke-linecap="round"/>',
+ chat:'<path d="M48 92h24v14H60l-7 6v-6h-5z" fill="none" stroke="C" stroke-width="3" stroke-linejoin="round"/><path d="M54 99h12" stroke="C" stroke-width="2.4" stroke-linecap="round"/>',
+ key:'<circle cx="54" cy="100" r="6" fill="none" stroke="C" stroke-width="3"/><path d="M60 100h13M68 100v6M73 100v5" fill="none" stroke="C" stroke-width="3" stroke-linecap="round"/>',
+ spark:'<path d="M60 88l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="C"/>',
+ eye:'<path d="M46 100c6-9 22-9 28 0-6 9-22 9-28 0z" fill="none" stroke="C" stroke-width="3"/><circle cx="60" cy="100" r="4" fill="C"/>'
+};
+function robot(color,icon,cls){
+  var ic=(ICON[icon]||ICON.spark).replace(/C/g,color);
+  return '<svg class="robot '+(cls||'')+'" viewBox="0 0 120 140" role="img" aria-label="Robot guide">'+
+  '<g class="float">'+
+  '<line x1="60" y1="8" x2="60" y2="24" stroke="'+color+'" stroke-width="3" stroke-linecap="round"/><circle class="ant" cx="60" cy="7" r="5" fill="'+color+'"/>'+
+  '<rect x="26" y="24" width="68" height="50" rx="18" fill="var(--robot-body)" stroke="'+color+'" stroke-width="3"/>'+
+  '<rect x="33" y="31" width="54" height="36" rx="12" fill="var(--robot-face)"/>'+
+  '<circle class="eye" cx="48" cy="48" r="6" fill="'+color+'"/><circle class="eye" cx="72" cy="48" r="6" fill="'+color+'"/>'+
+  '<path d="M52 58q8 6 16 0" fill="none" stroke="'+color+'" stroke-width="3" stroke-linecap="round"/>'+
+  '<rect x="36" y="78" width="48" height="42" rx="13" fill="var(--robot-body)" stroke="'+color+'" stroke-width="3"/>'+
+  ic+
+  '<path d="M36 90q-12 4-12 16" fill="none" stroke="'+color+'" stroke-width="5" stroke-linecap="round"/>'+
+  '<g class="wave"><path d="M84 90q12-2 14-18" fill="none" stroke="'+color+'" stroke-width="5" stroke-linecap="round"/></g>'+
+  '<rect x="42" y="122" width="14" height="8" rx="4" fill="'+color+'"/><rect x="64" y="122" width="14" height="8" rx="4" fill="'+color+'"/>'+
+  '</g></svg>';
 }
 
-function closeDemoModal(){document.getElementById('demoModal').classList.remove('active');}
+/* ---------- data ---------- */
+var HUB=[
+ ['PAYPE App','Your PAYPE account','https://app.paype.co.in/login','#007F6E','P'],
+ ['BankMe','Customers and retailers','https://bankme.co.in','#2F6FED','B'],
+ ['BankMe Partners','For API and white-label providers','https://partners.bankme.co.in','#1B8F5A','BP'],
+ ['PAYPE AI Builder','Build and deploy apps','https://builder.paype.co.in/app','#6B3FC4','AI'],
+ ['PAYPE Quant','Market research agents (pilot sign-in)','https://agents.paype.co.in/console/','#0B7A75','Q'],
+ ['PAYPE Bill','Quotations and invoices','https://billing.paype.co.in','#C2410C','₹'],
+ ['ERP, CRM and Inventory','Run the business','https://erp.paype.co.in','#0E7490','E'],
+ ['HR and Payroll','Team, leave, payroll inputs','https://hr.paype.co.in','#B4236A','HR'],
+ ['Payment Gateway','Merchant dashboard','https://pg.paype.co.in','#0F766E','PG'],
+ ['Agent Console','Safety layer for AI agents (Guard)','https://agents.paype.co.in/console/','#7C3AED','AG'],
+ ['PAYPE Social','Community and network','https://social.paype.co.in','#A16207','S']
+];
+var SVC=[
+ {n:'Payment Gateway',tag:'live',c:'#00B8A0',i:'coin',d:'Accept online payments on your website or app and see every payment in one dashboard.',
+  s:[['Sign up','Create your merchant account and verify your business.'],['Connect','Add the checkout to your site or app, or share a payment link.'],['Customer pays','Your customer pays with the method they prefer.'],['You see it','Payments, settlements and reports appear in your dashboard.']],
+  l:[['Open','https://pg.paype.co.in']]},
+ {n:'BankMe',tag:'live',c:'#4C8DFF',i:'bank',d:'Wallet, money transfer, bill payments, verification and more, for retailers to serve their customers. APIs and white-label options for partners.',
+  s:[['Join','Sign up as a retailer, or as an API or white-label partner, and complete verification.'],['Fund','Add balance to your wallet.'],['Serve','Offer services to your customers from one app.'],['Track','See every transaction and report in your portal.']],
+  l:[['Open BankMe','https://bankme.co.in'],['API and white-label partners','https://partners.bankme.co.in']],note:'Which services you can offer depends on your approvals and verification.'},
+ {n:'ERP, CRM and Inventory',tag:'live',c:'#22C1D6',i:'grid',d:'Leads and customers, stock, purchases and accounts in one system, with a separate space for every company.',
+  s:[['Set up','Create your company and add your team.'],['Add data','Customers, leads, products and stock.'],['Operate','Raise invoices, record purchases, follow up leads.'],['Review','Dashboards and reports for the owner.']],
+  l:[['Open ERP','https://erp.paype.co.in']]},
+ {n:'HR and Payroll',tag:'live',c:'#FF5FA2',i:'people',d:'Employees, attendance and leave, with the inputs your payroll needs.',
+  s:[['Add team','Create employee records.'],['Track','Attendance and leave requests.'],['Prepare','Payroll inputs are collected and checked.'],['Report','Summaries for managers and accounts.']],
+  l:[['Open HR','https://hr.paype.co.in']],note:'Payroll, tax and statutory filings remain the responsibility of your accountant.'},
+ {n:'PAYPE Bill',tag:'live',c:'#FF8A3D',i:'qr',d:'Quotations and invoices for small businesses, with a scan-and-pay QR on every bill.',
+  s:[['Add','Your customers and items.'],['Quote','Make a quotation and share it.'],['Bill','Turn it into an invoice with tax lines and a pay QR.'],['Get paid','The customer scans and pays; you see it on the bill.']],
+  l:[['Open PAYPE Bill','https://billing.paype.co.in']]},
+ {n:'AI Builder',tag:'live',c:'#A774FF',i:'wrench',d:'Describe the app you need. The builder plans it, builds it, tests it and prepares it for release, with a person approving each release.',
+  s:[['Describe','Tell it what you want in plain words.'],['Plan and build','Requirements, design and code are produced.'],['Check','Automated tests and reviews run.'],['Approve and release','You approve; it is deployed.']],
+  l:[['See plans','https://builder.paype.co.in/buy/'],['Sign in','https://builder.paype.co.in/app']]},
+ {n:'Safety layer for AI agents (Guard)',tag:'pilot',c:'#9B6BFF',i:'shield',d:'AI agents should not act on your money, data or customers unchecked. Guard sits between every agent and your systems: it applies your rules, asks a named person to approve risky actions, can stop every agent at once, and keeps a tamper-evident record. It is the base that Quant and the future agents below run on.',
+  s:[['Set rules','Say what each agent may and may not do, and how much.'],['Agent asks','Before acting, the agent asks Guard for permission.'],['Decide','Guard allows, sends to a person for approval, reduces the action, or blocks it.'],['Record and stop','Every decision is logged; one switch stops all agents.']],
+  l:[['Learn more','https://agents.paype.co.in'],['Console sign-in','https://agents.paype.co.in/console/']],note:'In pilot. Not a guarantee against all errors; people stay responsible. Agents are never asked for OTP, PIN or full Aadhaar.'},
+ {n:'PAYPE Social',tag:'live',c:'#F0B323',i:'chat',d:'A place to connect with customers and communities around your business.',
+  s:[['Join','Create a profile.'],['Share','Post updates.'],['Connect','Follow and talk with people.'],['Grow','See what your community responds to.']],
+  l:[['Open','https://social.paype.co.in']]}
+];
+var FUT=[
+ {w:'Research stage',n:'PAYPE Quant: market research agents',c:'#0B7A75',i:'coin',d:'A team of specialist agents that study a stock or the market from many angles (technical view, trend, volume, volatility, company background, global events) and write one plain report. Built to help small retail traders see through scams and hype. It gives information only: it does not trade, does not promise returns and is not investment advice.',
+  s:[['Collect','Uses the market data source you bring; PAYPE does not sell data.'],['Study','Specialist agents each examine one angle.'],['Risk gate','A plain-code rule check, not an AI opinion, flags weak or unsafe ideas.'],['Report','You get a report marked “information only, the decision is yours”.']],
+  l:[['Pilot sign-in','https://agents.paype.co.in/console/']],note:'Not open to the public yet. Runs on paper (practice) mode first. Any use that needs a regulator’s registration will wait for it. Past or practice results do not predict future results.'},
+ {w:'Idea stage, no date',n:'Protection robots and cyber defence',c:'#4C8DFF',i:'shield',d:'For protection only, never for attack. Agents that watch a border, a site or a network, spot something unusual, and alert people; and agents that defend systems against hackers. Every alarm goes to a human decision-maker. No weapons and no offensive actions are planned.',
+  s:[['Watch','Cameras, sensors and network signals are monitored.'],['Notice','Unusual events are picked out and ranked.'],['Alert','The right person is called, with the evidence.'],['Human decides','People choose the response; agents never act on their own against anyone.']],
+  note:'An early idea. It would need partners, legal permissions and safety testing before anything is built or offered. Nothing here is a contract or an approval.'},
+ {w:'Idea stage, no date',n:'Hospital agents',c:'#FF5FA2',i:'people',d:'Agents that read data from hospital devices and records (with the patient’s consent) and prepare clear reports for doctors and patients: trends, missed readings, appointment and follow-up reminders. The doctor makes every medical decision; the agent does not diagnose or prescribe.',
+  s:[['Connect','Devices and records are linked with consent and strict privacy.'],['Collect','Readings arrive in one place, labelled by patient.'],['Summarise','A short report for the doctor, and a simple one for the patient.'],['Doctor decides','The doctor reviews and acts; every step is logged.']],
+  note:'An early idea. Controlling medical devices needs medical-device approvals and hospital testing. No clinical claims are made.'}
+];
+var ROAD=[
+ {w:'Jan–Feb 2027',n:'One sign-in',c:'#4C8DFF',i:'key',d:'A single PAYPE account that opens every product, instead of a login for each.',
+  s:[['Create','One account with your mobile number.'],['Verify','Code by SMS and an authenticator app.'],['Choose','See only the products you use.'],['Switch','Move between products without signing in again.']]},
+ {w:'Feb–Mar 2027',n:'One cart and checkout',c:'#00B8A0',i:'coin',d:'Pick products from any PAYPE site, pay once through the PAYPE gateway, and get one invoice.',
+  s:[['Choose','Add products to one cart.'],['Review','Prices and taxes shown clearly.'],['Pay','Through the PAYPE payment gateway.'],['Receive','One invoice; the product is switched on for you.']]},
+ {w:'Jan–Jun 2027',n:'Department agents',c:'#9B6BFF',i:'spark',d:'Helpers for sales, accounts, support, HR and operations. Each one prepares work and one named person approves it.',
+  s:[['Assign','Choose the work and the person who approves.'],['Prepare','The agent drafts from your own data.'],['Check','Rules and limits apply; people can stop it any time.'],['Approve','A person approves; the action is logged.']]},
+ {w:'Mar–Apr 2027',n:'Quotation-to-payment agent',c:'#FF8A3D',i:'qr',d:'Drafts the quotation, follow-ups, discount options, the pay-by-QR request and the invoice. Your head of department approves each step.',
+  s:[['Quote','Draft from your price list.'],['Follow up','Reminders prepared for you to send.'],['Collect','Payment request with a QR; payments matched.'],['Invoice','Draft with taxes; the approver signs off.']]},
+ {w:'Apr–May 2027',n:'Second pair of eyes',c:'#FF5FA2',i:'eye',d:'Reads finished work and asks the approver to double-check anything that looks off. It only flags; it never changes or blocks.',
+  s:[['Read','Looks at a finished quotation or invoice.'],['Spot','Finds a line that may be wrong.'],['Ask','Sends a question with the reason.'],['Decide','The approver decides; no scores about people.']]},
+ {w:'May–Jun 2027',n:'New customer, ready in minutes',c:'#22C1D6',i:'grid',d:'When a partner becomes a customer, their billing and ERP accounts are created together, each kept private to that company.',
+  s:[['Approve','Mark the partner as a customer.'],['Create','Billing and ERP spaces are set up.'],['Check','You see which steps are done and can retry.'],['Start','The customer logs in and begins.']]}
+];
 
-document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDemoModal();});
+/* ---------- explainer (animated steps) ---------- */
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function explainer(steps,color,note){
+  var box=el('div','how');box.setAttribute('role','region');
+  var stage=el('div','stage'),nodes=[];
+  steps.forEach(function(s,i){var n=el('div','node','<i>'+(i+1)+'</i>'+s[0]);nodes.push(n);stage.appendChild(n)});
+  var bar=el('div','bar','<b></b>'),cap=el('div','cap'),ctl=el('div','ctl');
+  var prev=el('button','','Back'),play=el('button','',reduce?'Play':'Pause'),next=el('button','','Next');
+  [prev,play,next].forEach(function(b){b.type='button';ctl.appendChild(b)});
+  box.appendChild(stage);box.appendChild(bar);box.appendChild(cap);box.appendChild(ctl);
+  if(note)box.appendChild(el('p','note',note));
+  var cur=0,timer=null,playing=!reduce,DUR=3200,fill=bar.firstChild;
+  function show(i){cur=(i+steps.length)%steps.length;nodes.forEach(function(n,k){n.className='node'+(k===cur?' on':(k<cur?' done':''))});cap.textContent=steps[cur][1];
+    fill.style.transition='none';fill.style.width='0';if(playing&&!reduce){void fill.offsetWidth;fill.style.transition='width '+DUR+'ms linear';fill.style.width='100%'}else fill.style.width=((cur+1)/steps.length*100)+'%'}
+  function tick(){clearTimeout(timer);if(playing&&box.classList.contains('open'))timer=setTimeout(function(){show(cur+1);tick()},DUR)}
+  prev.onclick=function(){show(cur-1);tick()};next.onclick=function(){show(cur+1);tick()};
+  play.onclick=function(){playing=!playing;play.textContent=playing?'Pause':'Play';show(cur);tick()};
+  box.start=function(){show(0);tick()};box.stop=function(){clearTimeout(timer)};
+  return box;
+}
+function card(o,isRoad){
+  var c=el('article','card svc');
+  var label={live:'Live',pilot:'Pilot',early:'Early access'}[o.tag];
+  var top=el('div','top');
+  top.innerHTML=robot(o.c,o.i);
+  var tx=el('div','');
+  if(isRoad)tx.appendChild(el('div','when',o.w));else tx.appendChild(el('span','tag '+o.tag,label));
+  if(isRoad)tx.appendChild(el('span','tag plan','Planned'));
+  tx.appendChild(el('h3','',o.n));
+  top.appendChild(tx);c.appendChild(top);
+  c.appendChild(el('p','desc',o.d));
+  var row=el('div','row'),b=el('button','','How it works');b.type='button';b.setAttribute('aria-expanded','false');
+  var ex=explainer(o.s,o.c,o.note||(isRoad?'Planned feature; details and dates may change.':''));
+  b.onclick=function(){var open=!ex.classList.contains('open');ex.classList.toggle('open',open);b.setAttribute('aria-expanded',open);b.textContent=open?'Hide':'How it works';if(open)ex.start();else ex.stop()};
+  row.appendChild(b);
+  (o.l||[]).forEach(function(l){var a=el('a','btn');a.textContent=l[0];a.href=l[1];row.appendChild(a)});
+  c.appendChild(row);c.appendChild(ex);return c;
+}
+
+/* ---------- build the page ---------- */
+var team=$('#heroTeam');team.innerHTML=[['#00B8A0','coin'],['#4C8DFF','bank'],['#FF8A3D','qr'],['#9B6BFF','shield']].map(function(r){return robot(r[0],r[1])}).join('');
+var hub=$('#hub');HUB.forEach(function(h){var a=el('a','');a.href=h[2];a.rel='noopener';a.innerHTML='<span class="dot" style="background:'+h[3]+'">'+h[4]+'</span><div><b></b><span></span></div>';a.querySelector('b').textContent=h[0];a.querySelector('div span').textContent=h[1];hub.appendChild(a)});
+var svc=$('#svc');SVC.forEach(function(s){svc.appendChild(card(s,false))});
+var rd=$('#road');ROAD.forEach(function(s){rd.appendChild(card(s,true))});
+var fu=$('#fut');FUT.forEach(function(s){fu.appendChild(card(s,true))});
+
+var P=[
+ {t:'Guard Pilot',a:'₹25,000',u:'per month + GST',tag:'Pilot',pts:['One organisation, sandbox and paper mode','Up to 100,000 guarded decisions a month','5 console seats, tamper-evident audit log','Kill switch with two-person release'],cta:['Start a pilot','https://agents.paype.co.in']},
+ {t:'Guard Business',a:'₹95,000',u:'per month + GST',tag:'Pilot',pts:['Everything in Pilot','Up to 1,000,000 guarded decisions a month','20 console seats and team roles','Connect your own agents (low-risk actions)'],cta:['Talk to us','https://agents.paype.co.in']},
+ {t:'Stock Check',a:'from ₹299',u:'per month (opening soon)',tag:'Opening soon',pts:['Starter ₹299: 30 reports a month','Plus ₹799: 120 reports a month','Pro ₹1,999: 400 reports a month','Fact reports with sources; not investment advice']}
+];
+var pg=$('#prices');P.forEach(function(p){var d=el('div','card price');d.innerHTML='<span class="tag pilot"></span><h3></h3><div class="amt"></div><div class="small muted"></div><ul></ul>';
+ d.querySelector('.tag').textContent=p.tag;d.querySelector('h3').textContent=p.t;d.querySelector('.amt').textContent=p.a;d.querySelector('.small').textContent=p.u;
+ p.pts.forEach(function(x){d.querySelector('ul').appendChild(el('li','',x))});
+ if(p.cta){var a=el('a','btn primary');a.textContent=p.cta[0];a.href=p.cta[1];d.appendChild(a)}pg.appendChild(d)});
+})();
 </script>
 </body>
 </html>
