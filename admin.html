@@ -345,13 +345,13 @@ tr:hover td{background:var(--bg3)}
           </div>
           <div style="background:var(--bg2);border:1px solid rgba(245,158,11,.3);border-radius:14px;padding:22px">
             <div style="font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:900;color:var(--gold);margin-bottom:6px">Pro ⚡</div>
-            <div style="font-size:1.6rem;font-weight:900;margin-bottom:4px">₹2,499<span style="font-size:.8rem;color:var(--muted);font-weight:400">/mo</span></div>
+            <div style="font-size:1.6rem;font-weight:900;margin-bottom:4px">₹2,999<span style="font-size:.8rem;color:var(--muted);font-weight:400">/mo</span></div>
             <div style="font-size:.8rem;color:var(--muted)">10 Apps · 100K Users · Advanced Analytics</div>
             <div style="margin-top:12px;font-size:.78rem;color:var(--green)">● Active</div>
           </div>
           <div style="background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:22px">
             <div style="font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:900;color:var(--gold);margin-bottom:6px">Enterprise</div>
-            <div style="font-size:1.6rem;font-weight:900;margin-bottom:4px">₹8,499<span style="font-size:.8rem;color:var(--muted);font-weight:400">/mo</span></div>
+            <div style="font-size:1.6rem;font-weight:900;margin-bottom:4px">₹8,999<span style="font-size:.8rem;color:var(--muted);font-weight:400">/mo</span></div>
             <div style="font-size:.8rem;color:var(--muted)">Unlimited Apps · Unlimited Users · Priority</div>
             <div style="margin-top:12px;font-size:.78rem;color:var(--green)">● Active</div>
           </div>
@@ -792,7 +792,7 @@ function resolveTicket(id){
     <div class="mf-row">
       <div class="mf"><label>Plan</label>
         <select id="acPlan">
-          <option value="starter">Starter - ₹799</option>
+          <option value="starter">Starter - ₹749</option>
           <option value="pro">Pro - ₹2,999</option>
           <option value="enterprise">Enterprise - ₹8,999</option>
         </select>
@@ -826,7 +826,7 @@ function resolveTicket(id){
     <div style="background:var(--bg3);border-radius:12px;padding:16px;margin-bottom:16px">
       <div style="font-weight:700;font-size:.88rem;margin-bottom:12px;color:var(--gold)">⚡ Starter Plan</div>
       <div class="mf-row">
-        <div class="mf"><label>Price (₹/month)</label><input type="number" id="starterPrice" value="799"/></div>
+        <div class="mf"><label>Price (₹/month)</label><input type="number" id="starterPrice" value="749"/></div>
         <div class="mf"><label>Credits</label><input type="number" id="starterCredits" value="100"/></div>
       </div>
       <div class="mf"><label>Apps Allowed</label><input type="number" id="starterApps" value="3"/></div>
@@ -873,7 +873,7 @@ function showAddPlanModal(){
   db.collection('paype_settings').doc('plans').get().then(function(snap){
     if(snap.exists){
       var d=snap.data();
-      if(d.starter){document.getElementById('starterPrice').value=d.starter.price||799;document.getElementById('starterCredits').value=d.starter.credits||100;document.getElementById('starterApps').value=d.starter.apps||3;}
+      if(d.starter){document.getElementById('starterPrice').value=d.starter.price||749;document.getElementById('starterCredits').value=d.starter.credits||100;document.getElementById('starterApps').value=d.starter.apps||3;}
       if(d.pro){document.getElementById('proPrice').value=d.pro.price||2999;document.getElementById('proCredits').value=d.pro.credits||500;document.getElementById('proApps').value=d.pro.apps||10;}
       if(d.enterprise){document.getElementById('enterprisePrice').value=d.enterprise.price||8999;document.getElementById('enterpriseCredits').value=d.enterprise.credits||2000;document.getElementById('enterpriseApps').value=d.enterprise.apps||0;}
     }
@@ -895,7 +895,7 @@ function saveNewCustomer(){
   var notes=document.getElementById('acNotes').value.trim();
   var msg=document.getElementById('acMsg');
   var planNames={starter:'Starter',pro:'Pro',enterprise:'Enterprise'};
-  var prices={starter:799,pro:2999,enterprise:8999};
+  var prices={starter:749,pro:2999,enterprise:8999};
 
   if(!name){msg.className='modal-msg error';msg.textContent='Enter customer name.';return;}
   if(!email||!email.includes('@')){msg.className='modal-msg error';msg.textContent='Enter valid email.';return;}
@@ -941,7 +941,7 @@ function savePlans(){
   var db=firebase.firestore();
   var msg=document.getElementById('planMsg');
   var plans={
-    starter:{price:parseInt(document.getElementById('starterPrice').value)||799,credits:parseInt(document.getElementById('starterCredits').value)||100,apps:parseInt(document.getElementById('starterApps').value)||3},
+    starter:{price:parseInt(document.getElementById('starterPrice').value)||749,credits:parseInt(document.getElementById('starterCredits').value)||100,apps:parseInt(document.getElementById('starterApps').value)||3},
     pro:{price:parseInt(document.getElementById('proPrice').value)||2999,credits:parseInt(document.getElementById('proCredits').value)||500,apps:parseInt(document.getElementById('proApps').value)||10},
     enterprise:{price:parseInt(document.getElementById('enterprisePrice').value)||8999,credits:parseInt(document.getElementById('enterpriseCredits').value)||2000,apps:parseInt(document.getElementById('enterpriseApps').value)||0},
     updatedAt:new Date().toISOString()

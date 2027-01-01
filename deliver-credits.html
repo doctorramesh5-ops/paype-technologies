@@ -78,13 +78,13 @@ button:disabled{opacity:.5;cursor:not-allowed}
 
     <label>Plan Purchased</label>
     <select id="planSelect">
-      <option value="starter">Starter — ₹799 → 100 credits</option>
+      <option value="starter">Starter — ₹749 → 100 credits</option>
       <option value="pro">Pro — ₹2,999 → 500 credits</option>
       <option value="enterprise">Enterprise — ₹8,999 → 2000 credits</option>
     </select>
 
     <label>Amount Paid (₹)</label>
-    <input type="number" id="amountPaid" placeholder="799"/>
+    <input type="number" id="amountPaid" placeholder="749"/>
 
     <label>Credits to Add</label>
     <input type="number" id="creditsToAdd" value="100"/>
@@ -142,7 +142,7 @@ auth.onAuthStateChanged(function(user){
 });
 
 var planCredits = {starter:100, pro:500, enterprise:2000};
-var planPrices = {starter:799, pro:2999, enterprise:8999};
+var planPrices = {starter:749, pro:2999, enterprise:8999};
 var planNames = {starter:'Starter', pro:'Pro', enterprise:'Enterprise'};
 
 document.getElementById('planSelect').addEventListener('change', function(){

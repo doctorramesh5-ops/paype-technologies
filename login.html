@@ -604,7 +604,7 @@ function selectPlan(plan){
 }
 function continueToDashboard(){
   if(!selectedPlan) return;
-  var prices={starter:'799',pro:'2999',enterprise:'8999'};
+  var prices={starter:'749',pro:'2999',enterprise:'8999'};
   localStorage.setItem('paype_plan',selectedPlan);
   localStorage.setItem('paype_plan_price',prices[selectedPlan]);
   // Show payment screen
@@ -636,7 +636,7 @@ function setUPI(app){ var p={gpay:'name@oksbi',phonepe:'9999@ybl',paytm:'9999@pa
 function processPayment(){ openRazorpay(); }
 function openRazorpay(){
   var plan=localStorage.getItem('paype_plan')||'starter';
-  var price=localStorage.getItem('paype_plan_price')||'799';
+  var price=localStorage.getItem('paype_plan_price')||'749';
   var names={starter:'Starter',pro:'Pro',enterprise:'Enterprise'};
   var options={
     key:'rzp_live_Si0jGc1i23NVWo',
@@ -748,7 +748,7 @@ function paymentSuccess(){
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-bottom:32px">
       <div class="plan-card" id="planCard_starter" onclick="selectPlan('starter')" style="background:var(--card);border:2px solid var(--border);border-radius:20px;padding:28px;cursor:pointer;transition:all .3s;text-align:center">
         <div style="font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:900;margin-bottom:4px">Starter</div>
-        <div style="font-size:2.2rem;font-weight:900;color:var(--gold);margin:12px 0 4px;font-family:'Playfair Display',serif">₹799<span style="font-size:.85rem;color:var(--muted);font-weight:400;font-family:'DM Sans',sans-serif">/month</span></div>
+        <div style="font-size:2.2rem;font-weight:900;color:var(--gold);margin:12px 0 4px;font-family:'Playfair Display',serif">₹749<span style="font-size:.85rem;color:var(--muted);font-weight:400;font-family:'DM Sans',sans-serif">/month</span></div>
         <ul style="list-style:none;text-align:left;margin:12px 0 16px">
           <li style="font-size:.82rem;padding:5px 0;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--border)"><span style="color:var(--gold);font-weight:700">✓</span> 3 Apps</li>
           <li style="font-size:.82rem;padding:5px 0;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--border)"><span style="color:var(--gold);font-weight:700">✓</span> 100 Credits</li>
@@ -807,13 +807,13 @@ function paymentSuccess(){
         <div style="font-size:.8rem;color:var(--muted)">Monthly subscription</div>
       </div>
       <div style="text-align:right">
-        <div style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--gold)">₹<span id="ppsPlanPrice">799</span></div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--gold)">₹<span id="ppsPlanPrice">749</span></div>
         <div style="font-size:.75rem;color:var(--muted)">/month</div>
       </div>
     </div>
     <div style="text-align:center;color:var(--muted);font-size:.73rem;margin-bottom:16px">🔒 256-bit SSL encrypted · Powered by Razorpay</div>
     <div class="err red" id="payErr" style="text-align:center;margin-bottom:8px"></div>
-    <button onclick="openRazorpay()" style="width:100%;padding:14px;border-radius:12px;background:linear-gradient(135deg,var(--gold),var(--red));color:#000;font-weight:800;font-size:1rem;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;display:flex;align-items:center;justify-content:center;gap:8px">🔒 Pay ₹<span id="payBtnAmount">799</span> Securely</button>
+    <button onclick="openRazorpay()" style="width:100%;padding:14px;border-radius:12px;background:linear-gradient(135deg,var(--gold),var(--red));color:#000;font-weight:800;font-size:1rem;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;display:flex;align-items:center;justify-content:center;gap:8px">🔒 Pay ₹<span id="payBtnAmount">749</span> Securely</button>
     <div style="text-align:center;margin-top:12px;font-size:.75rem;color:var(--muted)">🎉 7-day free trial · No charge today · Cancel anytime</div>
   </div>
 </div>
